@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090d18;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.game-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(19px, 4vw, 28px);
+    letter-spacing: 3px;
+}
+
+h1 span {
+    color: #60e6c0;
+}
+
+header p {
+    color: #8290a8;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+button {
+    background: #60e6c0;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: #08131a;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.game-info {
+    display: flex;
+    gap: clamp(15px, 5vw, 45px);
+    margin-bottom: 14px;
+    color: #8290a8;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.game-info strong {
+    display: block;
+    color: #60e6c0;
+    font-size: 18px;
+    margin-top: 7px;
+}
+
+.canvas-container {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #27354d;
+    border-radius: 12px;
+    background: #111c31;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1000 / 550;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    color: #8795aa;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.controls span {
+    color: #60e6c0;
+    background: #172536;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.mobile-controls {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    .game-wrapper {
+        margin: 20px auto;
+    }
+
+    header {
+        margin-bottom: 20px;
+    }
+
+    header p {
+        font-size: 11px;
+    }
+
+    header button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .game-info {
+        justify-content: space-between;
+        gap: 8px;
+        font-size: 9px;
+    }
+
+    .game-info strong {
+        font-size: 15px;
+    }
+
+    .desktop-controls {
+        display: none;
+    }
+
+    .mobile-controls {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .mobile-controls button {
+        min-width: 65px;
+        min-height: 55px;
+        font-size: 18px;
+    }
+
+    #jumpBtn {
+        flex: 1;
+        max-width: 150px;
+    }
+}
